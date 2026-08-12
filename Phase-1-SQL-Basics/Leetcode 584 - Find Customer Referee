@@ -1,0 +1,9 @@
+# Method 1 -------------------------------------------(TC = 628ms)
+select name
+from Customer
+where referee_id is null or referee_id != 2;
+
+# Method 2 -------------------------------------------(TC = )
+select name
+from Customer
+where ifnull(referee_id, 0) <> 2;
