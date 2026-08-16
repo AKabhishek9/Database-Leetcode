@@ -1,0 +1,9 @@
+select * 
+from Patients
+WHERE conditions like ('DIAB1%') or conditions like ('% DIAB1%')
+
+/*
+SELECT * 
+FROM table_name 
+WHERE column_name LIKE '%your_char%';
+*/
